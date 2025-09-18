@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work With Us | Falcon Media</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Typed.js -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body class="bg-[#f8f8f6] text-gray-900">
+
+<header class="flex justify-between items-center px-10 py-4 bg-gray-50">
+  <!-- Logo -->
+   <a href="videoeditor.html">
+    <div class="flex items-center">
+      <img src="logo.png" alt="Falcon Media Logo" class="h-8 w-auto">
+    </div>
+   </a>
+  
+
+  <!-- Menu -->
+  <nav class="flex items-center space-x-8 font-medium">
+    <div class="relative group">
+      <button class="flex items-center hover:text-red-600">
+        Tools
+        <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
+      <!-- Dropdown -->
+      <div class="absolute left-0 mt-2 w-40 bg-white border rounded-md shadow-lg opacity-0 group-hover:opacity-100 transition">
+        <a href="#" class="block px-4 py-2 hover:bg-gray-100 hover:text-red-600">UTM Link Builder</a>
+      </div>
+    </div>
+
+    <a href="#" class="hover:text-red-600">Who we are</a>
+    <a href="#" class="hover:text-red-600">Work with us</a>
+    <a href="#" class="hover:text-red-600">Testimonials</a>
+    <a href="#" class="hover:text-red-600">Portfolio</a>
+    <a href="#" class="hover:text-red-600">FAQ</a>
+    <a href="#" class="hover:text-red-600">Pricing</a>
+    <a href="#" class="text-black px-1 py-2 rounded-md hover:text-red-600">Book a Call</a>
+  </nav>
+</header>
+
+
+  <!-- Hero -->
+   
+ <section class="relative text-center py-20 h-[500px] flex items-center justify-center">
+  <!-- Vídeo de fundo -->
+  <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+    <source src="#ADICIONAR VIDEO" type="video/mp4">
+    Seu navegador não suporta vídeos HTML5.
+  </video>
+
+  <!-- Overlay escuro -->
+  <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+
+  <!-- Conteúdo -->
+  <div class="relative z-10 text-white">
+    <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+      Work with <span id="typed" class="text-red-600"></span><br>
+    </h1>
+    <p class="mt-6 text-lg max-w-2xl mx-auto">
+      Join our team of amazing senior editors and creators.  
+      Help brands and entrepreneurs scale with high-performing videos.
+    </p>
+    <div class="mt-8">
+      <a href="#positions" class="bg-black text-white px-6 py-3 rounded-md shadow-md hover:bg-red-600 transition">
+        See Open Positions
+      </a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Why Work With Us -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-10 text-center">
+      <div>
+        <h3 class="text-2xl font-bold mb-4">Agility & Simplicity</h3>
+        <p class="text-gray-600">With Quadro, our intuitive visual tool, editors can receive, review, and deliver projects in just a few clicks – simple, secure, and hassle-free.</p>
+      </div>
+      <div>
+        <h3 class="text-2xl font-bold mb-4">Full Automation</h3>
+        <p class="text-gray-600">All the boring stuff is automated. Forget spreadsheets and endless emails – here, you only focus on editing while we take care of the rest.</p>
+      </div>
+      <div>
+        <h3 class="text-2xl font-bold mb-4">Team Spirit</h3>
+        <p class="text-gray-600">Collaboration is at the heart of everything we do. You’ll be part of a supportive community of editors and creators who share knowledge.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Open Positions -->
+<section id="positions" class="py-20 text-center">
+  <h2 class="text-3xl font-bold mb-8">Open Positions</h2>
+  <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8 px-6">
+
+    <!-- Card -->
+    <a href="videoeditor.html" class="block">
+      <div class="bg-white rounded-xl p-8 transition duration-300 transform hover:scale-105 hover:shadow-[0_0_20px_rgba(255,0,0,0.5)] cursor-pointer">
+        <h3 class="text-xl font-bold mb-3">Senior Video Editor</h3>
+        <p class="text-gray-600 mb-4">Full-time · Remote</p>
+        <span class="text-red-600 font-medium hover:underline">Apply Now →</span>
+      </div>
+    </a>
+
+    <!-- Card -->
+    <a href="videoeditor.html" class="block">
+      <div class="bg-white rounded-xl p-8 transition duration-300 transform hover:scale-105 hover:shadow-[0_0_20px_rgba(255,0,0,0.5)] cursor-pointer">
+        <h3 class="text-xl font-bold mb-3">Mid-Level Video Editor</h3>
+        <p class="text-gray-600 mb-4">Full-time · Remote</p>
+        <span class="text-red-600 font-medium hover:underline">Apply Now →</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="text-center py-8 text-gray-500 text-sm">
+    © 2025 Falcon Media. All rights reserved.
+  </footer>
+
+  <!-- Typed.js Config -->
+  <script>
+    var typed = new Typed('#typed', {
+      strings: ["Falcon Media", "Worldwide Clients"],
+      typeSpeed: 100,
+      backSpeed: 50,
+      backDelay: 2000,
+      loop: true
+    });
+  </script>
+</body>
+</html>
+
+
